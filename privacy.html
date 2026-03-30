@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Quinora Flora Retreat | Terms of Privacy & Service</title>
+  <!-- Google Fonts & modern styling -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0a0a0a;
+      font-family: 'Inter', sans-serif;
+      color: #f0eef7;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --black: #0c0b0f;
+      --black-soft: #141217;
+      --pink-primary: #ff3b6f;
+      --pink-deep: #e91e63;
+      --pink-soft: #ff99b9;
+      --pink-glow: rgba(255, 59, 111, 0.2);
+      --text-light: #fef5f8;
+      --gray-muted: #cdc9d4;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e1b24;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--pink-primary);
+      border-radius: 12px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* header */
+    header {
+      background: rgba(12, 11, 15, 0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 59, 111, 0.3);
+      padding: 18px 0;
+    }
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .logo h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #ff7b9c, #ff3b6f);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      font-size: 0.85rem;
+      color: var(--pink-soft);
+      letter-spacing: 1px;
+    }
+    nav ul {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+    nav a {
+      text-decoration: none;
+      color: #f0eef7;
+      font-weight: 500;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    nav a:hover, nav a.active {
+      color: var(--pink-primary);
+      text-shadow: 0 0 6px #ff3b6f;
+    }
+
+    /* legal hero */
+    .legal-hero {
+      padding: 55px 0 35px;
+      text-align: center;
+      background: radial-gradient(circle at 20% 30%, #1e1824, #08070b);
+      border-bottom: 1px solid rgba(255, 59, 111, 0.2);
+    }
+    .legal-hero h2 {
+      font-size: 2.8rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      background: linear-gradient(145deg, #fff, #ff99b9);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 12px;
+    }
+    .legal-hero p {
+      max-width: 780px;
+      margin: 0 auto;
+      font-size: 1.15rem;
+      color: var(--gray-muted);
+    }
+    .last-updated {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      color: #ff99b9;
+      letter-spacing: 0.3px;
+    }
+
+    /* policy content blocks */
+    .legal-container {
+      margin: 48px 0 68px;
+    }
+    .legal-card {
+      background: var(--black-soft);
+      border-radius: 42px;
+      padding: 38px 40px;
+      margin-bottom: 48px;
+      border-left: 5px solid var(--pink-primary);
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 25px -12px rgba(0,0,0,0.6);
+    }
+    .legal-card h2 {
+      font-size: 2rem;
+      font-family: 'Playfair Display', serif;
+      color: var(--pink-soft);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .legal-card h2 i {
+      font-size: 1.8rem;
+      color: var(--pink-primary);
+    }
+    .legal-card h3 {
+      font-size: 1.35rem;
+      margin: 28px 0 12px 0;
+      color: #ffb7cf;
+      font-weight: 600;
+    }
+    .legal-card p, .legal-card li {
+      color: #ddd6e8;
+      font-size: 1.03rem;
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+    .legal-card ul, .legal-card ol {
+      margin: 16px 0 20px 28px;
+    }
+    .legal-card li {
+      margin-bottom: 8px;
+    }
+    .legal-card a {
+      color: var(--pink-primary);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--pink-primary);
+    }
+    .legal-card a:hover {
+      color: #ff99b9;
+    }
+    .highlight-pink {
+      background: rgba(255, 59, 111, 0.12);
+      border-left: 3px solid var(--pink-primary);
+      padding: 14px 22px;
+      border-radius: 24px;
+      margin: 22px 0;
+    }
+    hr.divider-light {
+      margin: 28px 0;
+      border-color: #2e2a36;
+    }
+
+    /* footer same as main */
+    footer {
+      background: #07060a;
+      padding: 48px 0 32px;
+      margin-top: 20px;
+      border-top: 2px solid var(--pink-primary);
+    }
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+    .footer-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--pink-soft);
+    }
+    .footer-info p {
+      margin: 8px 0;
+      font-size: 1rem;
+    }
+    .footer-info i {
+      color: var(--pink-primary);
+      width: 28px;
+    }
+    .footer-copy {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.85rem;
+      color: #7a718b;
+    }
+    hr {
+      border-color: #2e2a36;
+      margin: 20px 0;
+    }
+    @media (max-width: 760px) {
+      .legal-card { padding: 28px 22px; }
+      .legal-hero h2 { font-size: 2rem; }
+      .container { padding: 0 20px; }
+      nav ul { gap: 16px; flex-wrap: wrap; justify-content: center; }
+      .legal-card h2 { font-size: 1.7rem; }
+    }
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--pink-primary);
+      border: none;
+      padding: 10px 24px;
+      border-radius: 60px;
+      font-weight: 600;
+      color: #0a0a0a;
+      cursor: pointer;
+      transition: 0.2s;
+      text-decoration: none;
+      margin-top: 12px;
+      font-size: 0.9rem;
+    }
+    .btn-back i {
+      color: #0a0a0a;
+    }
+    .btn-back:hover {
+      background: #e91e63;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo">
+      <h1>🌺 Quinora Flora Retreat</h1>
+      <p>where black elegance meets pink petals</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html" class="active">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="legal-hero">
+    <div class="container">
+      <h2>Terms of Privacy & Service</h2>
+      <p>Your trust blossoms with us — clear, fair, and respectful guidelines for our sanctuary community.</p>
+      <div class="last-updated"><i class="far fa-calendar-alt"></i> Last updated: March 28, 2026</div>
+      <a href="index.html" class="btn-back"><i class="fas fa-leaf"></i> Back to main garden</a>
+    </div>
+  </div>
+
+  <div class="container legal-container">
+    <!-- COMBINED TERMS OF USE + PRIVACY POLICY IN ONE COMPREHENSIVE PAGE -->
+    <div class="legal-card">
+      <h2><i class="fas fa-file-contract"></i> 1. Terms of Use</h2>
+      <p>Welcome to Quinora Flora Retreat (“Quinora”, “we”, “us”, “our”). By accessing or using our website, attending our events, purchasing plants, or engaging with our content, you agree to be bound by these Terms of Use. If you do not agree, please refrain from using our services.</p>
+      
+      <h3>1.1 Eligibility & Account Responsibility</h3>
+      <p>You must be at least 18 years old to make purchases or register for workshops. Minors under 18 must have parental/guardian consent. Any account created with us (e.g., newsletter, class registration) must be accurate and kept confidential. You are responsible for all activity under your account. Quinora reserves the right to refuse service, terminate accounts, or cancel orders at our sole discretion.</p>
+      
+      <h3>1.2 Workshops, Events & Nursery Sales</h3>
+      <p>All retreat workshops, garden tours, and plant purchases are subject to availability. We strive to display accurate plant descriptions, but natural variations occur. Prices are listed in USD and may change without notice. For cancellations, please refer to our 7-day refund policy: cancellations made 7+ days before an event receive full credit; within 7 days, non-refundable but transferable. Plant sales are final after 48 hours due to perishable nature, unless damaged upon arrival — contact us within 24h with photo proof.</p>
+      
+      <h3>1.3 Intellectual Property</h3>
+      <p>All content on this website — including text, graphics, logos, photography, video tutorials, and the “Pink & Black Garden Alchemy” concept — is the exclusive property of Quinora Flora Retreat or its content suppliers and is protected by international copyright laws. You may not reproduce, distribute, or exploit any material without written consent. However, you are welcome to share our articles for personal, non-commercial use with proper attribution.</p>
+      
+      <h3>1.4 User Conduct & Community Guidelines</h3>
+      <p>Our forum, comment sections, and social media channels are spaces for respectful exchange. Harassment, hate speech, spam, or misrepresentation of our brand will result in immediate ban. We encourage sharing your pink & black garden journeys and tagging @quinoraflora. By posting user-generated content (photos, stories), you grant Quinora a royalty-free license to feature them on our platforms with credit.</p>
+      
+      <div class="highlight-pink">
+        <i class="fas fa-seedling" style="margin-right: 12px; color: #ff3b6f;"></i> 
+        <strong>Garden Ethos:</strong> We embrace sustainable practices. Any promotion of harmful pesticides, invasive species, or unethical foraging is strictly prohibited.
+      </div>
+    </div>
+
+    <!-- PRIVACY POLICY CORE -->
+    <div class="legal-card">
+      <h2><i class="fas fa-user-shield"></i> 2. Privacy Policy – Your Data, Our Promise</h2>
+      <p>Quinora Flora Retreat respects your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information when you visit our website, register for events, purchase products, or interact with our botanical community. By using our services, you consent to the data practices described herein.</p>
+      
+      <h3>2.1 Information We Collect</h3>
+      <p><strong>Personal Data:</strong> Name, email address, phone number, billing/shipping address, payment details (processed via secure third-party gateways), workshop preferences, and gardening interests.<br>
+      <strong>Automatically Collected Data:</strong> IP address, browser type, device identifiers, pages visited, time spent, and referring URLs via cookies & similar technologies.<br>
+      <strong>Gardening Profile (optional):</strong> If you participate in our design consultations or surveys, we may collect your hardiness zone, plant wishlist, and garden photos to provide tailored advice.</p>
+      
+      <h3>2.2 How We Use Your Information</h3>
+      <ul>
+        <li>Process transactions, event registrations, and deliver plants/merchandise.</li>
+        <li>Send order confirmations, event reminders, and educational newsletters (you may opt-out anytime).</li>
+        <li>Improve our website experience, analyze trends, and personalize content (e.g., suggesting pink & black plant combos based on your zone).</li>
+        <li>Respond to customer service inquiries and support our retreat community.</li>
+        <li>Comply with legal obligations and prevent fraudulent activities.</li>
+      </ul>
+      
+      <h3>2.3 Sharing & Disclosure</h3>
+      <p>We never sell your personal data. We may share information with trusted third parties only to operate our business: shipping carriers, payment processors (Stripe/PayPal), email marketing platforms (Mailchimp), and analytics (Google Analytics). All partners adhere to strict confidentiality. Additionally, we may disclose information if required by law or to protect the rights, property, or safety of Quinora, our visitors, or others.</p>
+      
+      <h3>2.4 Cookies & Tracking Technologies</h3>
+      <p>Our site uses cookies to remember preferences, analyze site traffic, and enhance your experience. You can manage cookie settings via browser controls. For full details, refer to our separate <a href="cookies.html">Cookies Policy</a>. By continuing to use the site, you consent to our cookie usage.</p>
+      
+      <h3>2.5 Data Security & Retention</h3>
+      <p>We implement industry-standard security measures — SSL encryption, firewalls, restricted access — to protect your information. However, no internet transmission is 100% secure. We retain personal data as long as necessary to fulfill the purposes outlined, or as required by law (e.g., transaction records for 7 years). You may request deletion of your account data by contacting hello@quinoraflora.com.</p>
+      
+      <h3>2.6 Your Privacy Rights (GDPR & CCPA)</h3>
+      <p>If you reside in the European Economic Area (EEA) or California, you have certain rights: access, rectification, erasure, restriction of processing, data portability, and the right to opt-out of sale (we do not sell data). To exercise these rights, email us with "Privacy Request" in the subject. We will respond within 30 days. You also have the right to lodge a complaint with a supervisory authority.</p>
+    </div>
+
+    <!-- ADDITIONAL LEGAL PROVISIONS: DISCLAIMER, LIMITATION OF LIABILITY, INDEMNIFICATION -->
+    <div class="legal-card">
+      <h2><i class="fas fa-balance-scale"></i> 3. Disclaimers & Limitation of Liability</h2>
+      <p><strong>Educational Content:</strong> The gardening advice, tutorials, and plant information provided on our website and workshops are for informational purposes only. Plant toxicity, allergic reactions, and growing conditions vary — always conduct independent research. Quinora does not guarantee specific gardening results.</p>
+      <p><strong>Third-Party Links:</strong> Our site may contain links to external partners or resources. We are not responsible for the content or privacy practices of those sites. Please review their policies independently.</p>
+      <p><strong>Limitation of Liability:</strong> To the maximum extent permitted by law, Quinora Flora Retreat and its affiliates shall not be liable for any indirect, incidental, or consequential damages arising from use of our services, plant purchases, or attendance at events, even if advised of the possibility. Our total liability shall not exceed the amount paid by you, if any, for accessing our services.</p>
+      <div class="highlight-pink">
+        <i class="fas fa-exclamation-triangle"></i> <strong>Important:</strong> Certain plants featured in our pink & black collections may be toxic to pets or humans if ingested. Always verify plant safety and keep out of reach of children/animals.
+      </div>
+    </div>
+
+    <div class="legal-card">
+      <h2><i class="fas fa-gavel"></i> 4. Indemnification & Governing Law</h2>
+      <p>You agree to indemnify, defend, and hold harmless Quinora Flora Retreat, its owners, employees, and partners from any claims, damages, losses, liabilities, costs, or expenses (including reasonable attorney fees) arising out of your breach of these Terms, misuse of our site, or violation of any law or third-party rights.</p>
+      <p>These Terms and any disputes related to them shall be governed by the laws of the State of California, without regard to conflict of law principles. Any legal action shall be brought exclusively in the state or federal courts located in Santa Clara County, California. You consent to personal jurisdiction therein.</p>
+    </div>
+
+    <div class="legal-card">
+      <h2><i class="fas fa-envelope-open-text"></i> 5. Communication & Opt-Out Choices</h2>
+      <p>We love staying connected through our “Petal Post” newsletter, which includes seasonal tips, event invitations, and exclusive offers. You may unsubscribe at any time by clicking the “unsubscribe” link at the bottom of each email or by contacting us. For SMS alerts (if opted in), message frequency varies; reply STOP to cancel. Standard messaging rates may apply.</p>
+      <p>For any questions regarding these Terms of Privacy, data practices, or to submit a formal request, please reach out:</p>
+      <p><i class="fas fa-map-marker-alt"></i> Quinora Flora Retreat – Legal Dept, 1280 Edenvale Lane, Serenity Valley, CA 93928<br>
+      <i class="fas fa-envelope"></i> legal@quinoraflora.com &nbsp;|&nbsp; <i class="fas fa-phone-alt"></i> +1 (888) 427-9467 (Mon-Fri, 10am–5pm PST)</p>
+    </div>
+
+    <!-- CHILDREN'S PRIVACY & MODIFICATIONS -->
+    <div class="legal-card">
+      <h2><i class="fas fa-child"></i> 6. Children’s Privacy & Policy Updates</h2>
+      <p>Our website and services are not intended for children under 13. We do not knowingly collect personal information from children under 13. If we become aware of such data, we will delete it immediately. Parents or guardians who believe their child has provided us with personal information should contact us.</p>
+      <p>We reserve the right to update these Terms of Privacy at any time. Material changes will be communicated via website notice or email. Continued use of our services after modifications constitutes acceptance of the revised terms. The “Last updated” date at the top indicates when this document was last revised.</p>
+      <hr class="divider-light">
+      <p><strong>In the spirit of transparency:</strong> Quinora Flora Retreat is committed to honoring both your privacy and your passion for horticulture. Just as a garden requires trust in nature, we strive to earn your trust through clarity, fairness, and the beauty of ethical practice.</p>
+    </div>
+
+    <!-- ACKNOWLEDGMENT SECTION -->
+    <div class="legal-card">
+      <h2><i class="fas fa-check-circle"></i> Acknowledgment of Terms</h2>
+      <p>By using our website, purchasing plants, or attending any Quinora Flora Retreat event, you acknowledge that you have read, understood, and agreed to be bound by these Terms of Privacy and Service, including any future amendments. This agreement constitutes the entire understanding between you and Quinora regarding its subject matter.</p>
+      <p><i class="fas fa-heart" style="color: #ff3b6f;"></i> Thank you for being part of our pink & black gardening sanctuary — where every leaf, petal, and interaction is cultivated with care.</p>
+      <div style="margin-top: 24px;">
+        <a href="index.html" class="btn-back"><i class="fas fa-arrow-left"></i> Return to Quinora Home</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>🌺 Quinora Flora Retreat</h3>
+        <p><i class="fas fa-map-marker-alt"></i>  1280 Edenvale Lane, Serenity Valley, CA 93928</p>
+        <p><i class="fas fa-phone-alt"></i>  +1 (888) 427-9467  |  +1 (408) 555-QUINORA</p>
+        <p><i class="far fa-envelope"></i>  hello@quinoraflora.com</p>
+        <p><i class="far fa-clock"></i>  Open daily: 9am – 6pm (April–Oct) | 10am–4pm (Nov–Mar)</p>
+      </div>
+      <div class="footer-info">
+        <p><strong>Visit our nursery & meditation gardens</strong><br>Experience the pink & black wonder in person. Group tours available.</p>
+        <p><i class="fab fa-instagram"></i> @quinoraflora  |  <i class="fab fa-pinterest"></i> pinkblackgarden</p>
+        <p><i class="fas fa-shield-alt"></i> <a href="terms.html" style="color:#ff99b9;">Terms of Privacy</a> | <a href="privacy.html" style="color:#ff99b9;">Privacy Policy</a></p>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-copy">
+      <p>© 2026 Quinora Flora Retreat — Cultivating Contrast, Honoring Nature. All rights reserved. | A pink & black botanical sanctuary since 2018.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

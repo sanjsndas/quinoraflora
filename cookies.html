@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Quinora Flora Retreat | Cookies Policy — Pink & Black Sanctuary</title>
+  <!-- Google Fonts & modern styling -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0a0a0a;
+      font-family: 'Inter', sans-serif;
+      color: #f0eef7;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --black: #0c0b0f;
+      --black-soft: #141217;
+      --pink-primary: #ff3b6f;
+      --pink-deep: #e91e63;
+      --pink-soft: #ff99b9;
+      --pink-glow: rgba(255, 59, 111, 0.2);
+      --text-light: #fef5f8;
+      --gray-muted: #cdc9d4;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e1b24;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--pink-primary);
+      border-radius: 12px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* header same as main site */
+    header {
+      background: rgba(12, 11, 15, 0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 59, 111, 0.3);
+      padding: 18px 0;
+    }
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .logo h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #ff7b9c, #ff3b6f);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      font-size: 0.85rem;
+      color: var(--pink-soft);
+      letter-spacing: 1px;
+    }
+    nav ul {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+    nav a {
+      text-decoration: none;
+      color: #f0eef7;
+      font-weight: 500;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    nav a:hover, nav a.active {
+      color: var(--pink-primary);
+      text-shadow: 0 0 6px #ff3b6f;
+    }
+
+    /* page hero */
+    .page-hero {
+      padding: 70px 0 40px;
+      text-align: center;
+      background: radial-gradient(circle at 20% 30%, #1e1824, #08070b);
+      border-bottom: 1px solid rgba(255, 59, 111, 0.2);
+    }
+    .page-hero h1 {
+      font-size: 3rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      background: linear-gradient(145deg, #fff, #ff99b9);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .page-hero p {
+      max-width: 680px;
+      margin: 18px auto 0;
+      font-size: 1.2rem;
+      color: var(--gray-muted);
+    }
+
+    /* cookie policy main content */
+    .policy-card {
+      background: var(--black-soft);
+      border-radius: 42px;
+      padding: 48px 40px;
+      margin: 60px 0 80px;
+      border: 1px solid rgba(255, 59, 111, 0.3);
+      box-shadow: 0 25px 35px -12px rgba(0,0,0,0.6);
+    }
+    .policy-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin: 1.8rem 0 1rem;
+      color: var(--pink-soft);
+      border-left: 4px solid var(--pink-primary);
+      padding-left: 20px;
+    }
+    .policy-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .policy-card h3 {
+      font-size: 1.4rem;
+      margin: 1.5rem 0 0.8rem;
+      color: #ffb7ce;
+      font-weight: 600;
+    }
+    .policy-card p, .policy-card li {
+      color: #ddd2ec;
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+    .policy-card ul, .policy-card ol {
+      margin: 0.8rem 0 1.2rem 2rem;
+    }
+    .policy-card li {
+      margin-bottom: 0.4rem;
+    }
+    .policy-card a {
+      color: var(--pink-primary);
+      text-decoration: none;
+      border-bottom: 1px dotted rgba(255, 59, 111, 0.5);
+    }
+    .policy-card a:hover {
+      color: #ff99b9;
+    }
+    .cookie-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 59, 111, 0.12);
+      border-radius: 100px;
+      padding: 8px 20px;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+      border: 1px solid rgba(255, 59, 111, 0.4);
+    }
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 28px 0;
+      background: #1a1722;
+      border-radius: 24px;
+      overflow: hidden;
+    }
+    .cookie-table th, .cookie-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid #2e2a3a;
+    }
+    .cookie-table th {
+      background: #221e2c;
+      color: var(--pink-soft);
+      font-weight: 600;
+    }
+    .cookie-table tr:last-child td {
+      border-bottom: none;
+    }
+    hr {
+      border-color: #332e3f;
+      margin: 32px 0;
+    }
+    .consent-box {
+      background: #0f0d16;
+      border-radius: 28px;
+      padding: 28px;
+      margin: 40px 0 20px;
+      border: 1px solid rgba(255, 59, 111, 0.4);
+      text-align: center;
+    }
+    .btn-cookie {
+      background: var(--pink-primary);
+      border: none;
+      padding: 12px 28px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0a0a0a;
+      cursor: pointer;
+      transition: 0.2s;
+      margin: 10px 8px;
+      font-family: 'Inter', sans-serif;
+    }
+    .btn-cookie-outline {
+      background: transparent;
+      border: 2px solid var(--pink-primary);
+      padding: 10px 26px;
+      border-radius: 60px;
+      color: var(--pink-primary);
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: 'Inter', sans-serif;
+    }
+    .btn-cookie-outline:hover {
+      background: var(--pink-primary);
+      color: #0a0a0a;
+    }
+    .btn-cookie:hover {
+      background: #ff5c87;
+      transform: scale(0.98);
+    }
+    .cookie-message {
+      background: rgba(255, 59, 111, 0.1);
+      border-radius: 20px;
+      padding: 14px 20px;
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+    footer {
+      background: #07060a;
+      padding: 48px 0 32px;
+      margin-top: 20px;
+      border-top: 2px solid var(--pink-primary);
+    }
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+    .footer-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--pink-soft);
+    }
+    .footer-info p {
+      margin: 8px 0;
+      font-size: 1rem;
+    }
+    .footer-info i {
+      color: var(--pink-primary);
+      width: 28px;
+    }
+    .footer-copy {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.85rem;
+      color: #7a718b;
+    }
+    @media (max-width: 760px) {
+      .container { padding: 0 20px; }
+      .page-hero h1 { font-size: 2.3rem; }
+      nav ul { gap: 16px; flex-wrap: wrap; justify-content: center; }
+      .policy-card { padding: 32px 24px; }
+      .cookie-table th, .cookie-table td { padding: 10px 12px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo">
+      <h1>🌺 Quinora Flora Retreat</h1>
+      <p>where black elegance meets pink petals</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html" class="active">Cookies Policy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero">
+    <div class="container">
+      <h1>🍪 Cookies & Digital Blossoms</h1>
+      <p>How we use cookies to nurture your experience — transparent, respectful, and always in harmony with your privacy.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="policy-card">
+      <div class="cookie-badge">
+        <i class="fas fa-cookie-bite" style="color: #ff3b6f; font-size: 1.4rem;"></i>
+        <span>Last updated: March 28, 2026 | version 2.0</span>
+      </div>
+      
+      <h2>🌿 What are cookies?</h2>
+      <p>Cookies are small text files stored on your device when you visit Quinora Flora Retreat's website. They help us remember your preferences, analyze site traffic, and ensure our digital garden flourishes for you. Just like a gentle breeze through our pink and black labyrinth, cookies enhance your journey without ever compromising your sanctuary.</p>
+      
+      <h2>🌸 How we use cookies</h2>
+      <p>We believe in total transparency. At Quinora, we use cookies only to improve functionality, personalize content, and understand which petals (pages) our visitors love most. We never sell your data or use invasive tracking.</p>
+      
+      <h3>📋 Types of cookies we serve</h3>
+      <table class="cookie-table">
+        <thead>
+          <tr><th>Cookie Category</th><th>Purpose</th><th>Duration</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Essential (Strictly Necessary)</td><td>Enable core functionality like page navigation, form submissions, and secure access. Without these, the retreat's digital gates cannot open properly.</td><td>Session / persistent up to 1 year</td></tr>
+          <tr><td>Preference & Functional</td><td>Remember your language choice, saved preferences (e.g., dark mode, favorite event), and personalized greetings.</td><td>Up to 12 months</td></tr>
+          <tr><td>Analytics & Performance</td><td>Help us understand how visitors interact with our site (pages visited, time spent) via aggregated, anonymized data. We use first-party analytics only.</td><td>Up to 24 months</td></tr>
+          <tr><td>Marketing & Social</td><td>Optional cookies that allow sharing via social channels and tailor content to your interests. Only set with your consent.</td><td>Persistent (until consent withdrawn)</td></tr>
+        </tbody>
+      </table>
+      
+      <h2>🖤 Your control & consent</h2>
+      <p>When you first arrive at Quinora Flora Retreat, you’ll see our elegant cookie banner — a gentle invitation to choose your comfort level. You can accept all, reject non-essential, or customize categories. Even after accepting, you can change your mind at any time via the "Cookie Preferences" link in the footer (or click the floating pink button below).</p>
+      <p>Most browsers also allow you to manage cookies through settings. If you disable cookies, essential features remain, but some personalized touches may wilt — just like a rose without morning sun.</p>
+      
+      <div class="consent-box">
+        <i class="fas fa-shield-alt" style="font-size: 2rem; color: #ff99b9; margin-bottom: 12px; display: inline-block;"></i>
+        <h3 style="margin-top: 0; font-size: 1.6rem;">🍃 Manage your cookie preferences</h3>
+        <p style="margin-bottom: 20px;">You're in full bloom control. Click below to adjust your cookie settings anytime — your choice, your serenity.</p>
+        <button id="acceptAllCookiesBtn" class="btn-cookie"><i class="fas fa-check-circle"></i> Accept all cookies</button>
+        <button id="rejectNonEssentialBtn" class="btn-cookie-outline"><i class="fas fa-cookie"></i> Reject non-essential</button>
+        <button id="customizeCookiesBtn" class="btn-cookie-outline"><i class="fas fa-sliders-h"></i> Customize settings</button>
+        <div id="cookieConsentStatus" class="cookie-message" style="display: none;">
+          <i class="fas fa-leaf"></i> <span id="consentStatusText"></span>
+        </div>
+      </div>
+      
+      <h2>📅 Third-party cookies & embedded content</h2>
+      <p>Occasionally we embed content like virtual garden tours (via YouTube) or our Instagram feed. These third-party services may set their own cookies. We only use such embeds after obtaining your consent for marketing cookies, respecting your privacy as if you were walking through our private arboretum.</p>
+      
+      <h2>🔐 Data security & retention</h2>
+      <p>Cookie data is stored securely and never shared with unaffiliated third parties. Any personal data collected through cookies is processed according to our <a href="privacy.html">Privacy Policy</a> and under strict EU/UK GDPR principles, as we welcome visitors from all over the world. Cookie lifespans are limited to what's necessary for each purpose.</p>
+      
+      <h2>✉️ More questions? We're here for you</h2>
+      <p>If you'd like to know more about our cookie practices or wish to withdraw consent in a specific way, reach out to our Data Florist (yes, that's what we call our privacy team) at <a href="mailto:privacy@quinoraflora.com">privacy@quinoraflora.com</a> or call <a href="tel:+18884279467">+1 (888) 427-9467</a>. We'll reply with the warmth of a sunlit greenhouse.</p>
+      
+      <hr>
+      <p style="font-size: 0.9rem; font-style: italic;"><i class="fas fa-seedling"></i> By continuing to use Quinora Flora Retreat, you acknowledge our use of essential cookies. For optional cookies, we rely on your clear consent. Thank you for being part of our sanctuary.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>🌺 Quinora Flora Retreat</h3>
+        <p><i class="fas fa-map-marker-alt"></i>  1280 Edenvale Lane, Serenity Valley, CA 93928</p>
+        <p><i class="fas fa-phone-alt"></i>  +1 (888) 427-9467  |  +1 (408) 555-QUINORA</p>
+        <p><i class="far fa-envelope"></i>  hello@quinoraflora.com</p>
+        <p><i class="far fa-clock"></i>  Open daily: 9am–6pm (Apr–Oct) | 10am–4pm (Nov–Mar)</p>
+      </div>
+      <div class="footer-info">
+        <p><strong>Visit our nursery & meditation gardens</strong><br>Experience the pink & black wonder in person. Group tours available.</p>
+        <p><i class="fab fa-instagram"></i> @quinoraflora  |  <i class="fab fa-pinterest"></i> pinkblackgarden</p>
+        <p><a href="#" id="openCookiePrefFooter" style="color: #ff99b9; text-decoration: underline;">🍪 Cookie Preferences</a></p>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-copy">
+      <p>© 2026 Quinora Flora Retreat — Cultivating Contrast, Honoring Nature. All rights reserved. | A pink & black botanical sanctuary since 2018.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Cookie preference simulation + interactive demo -->
+<script>
+  (function() {
+    // Helper to simulate stored consent level: 'all', 'essential_only', 'custom'
+    let currentConsent = localStorage.getItem('quinoraCookieConsent');
+    if (!currentConsent) {
+      // default banner would be shown, for this demo we simulate initial state as 'essential_only' but with notice.
+      currentConsent = 'essential_only';
+      localStorage.setItem('quinoraCookieConsent', currentConsent);
+    }
+    
+    const statusDiv = document.getElementById('cookieConsentStatus');
+    const statusSpan = document.getElementById('consentStatusText');
+    
+    function updateUIWithConsent(consentLevel) {
+      let message = '';
+      if (consentLevel === 'all') {
+        message = '🌸 You’ve accepted all cookies (functional, analytics, and marketing). Your digital retreat experience is now fully personalized.';
+      } else if (consentLevel === 'essential_only') {
+        message = '🖤 Only essential cookies are active. Non-essential cookies (analytics & marketing) are turned off. You can always change your mind.';
+      } else if (consentLevel === 'custom') {
+        message = '✨ Custom cookie settings applied: analytics & functional enabled, marketing disabled. Thank you for customizing.';
+      }
+      statusSpan.innerText = message;
+      statusDiv.style.display = 'flex';
+      setTimeout(() => {
+        if (statusDiv.style.display === 'flex') {
+          // keep visible a few seconds then fade, but not aggressive
+          setTimeout(() => {
+            if (statusDiv.style.display === 'flex') statusDiv.style.display = 'none';
+          }, 5000);
+        }
+      }, 100);
+    }
+    
+    function setConsentAndNotify(level) {
+      localStorage.setItem('quinoraCookieConsent', level);
+      currentConsent = level;
+      updateUIWithConsent(level);
+      // additional console feedback for demo
+      console.log(`[Quinora Flora] Cookie consent updated to: ${level}`);
+      // show subtle animation
+      const badge = document.querySelector('.cookie-badge');
+      if (badge) {
+        badge.style.transform = 'scale(1.02)';
+        setTimeout(() => { badge.style.transform = ''; }, 300);
+      }
+    }
+    
+    // Buttons
+    const acceptAllBtn = document.getElementById('acceptAllCookiesBtn');
+    const rejectNonEssentialBtn = document.getElementById('rejectNonEssentialBtn');
+    const customizeBtn = document.getElementById('customizeCookiesBtn');
+    const footerPrefLink = document.getElementById('openCookiePrefFooter');
+    
+    if (acceptAllBtn) {
+      acceptAllBtn.addEventListener('click', () => {
+        setConsentAndNotify('all');
+      });
+    }
+    if (rejectNonEssentialBtn) {
+      rejectNonEssentialBtn.addEventListener('click', () => {
+        setConsentAndNotify('essential_only');
+      });
+    }
+    if (customizeBtn) {
+      customizeBtn.addEventListener('click', () => {
+        // simulate a simple custom popup (for demo, set custom preset)
+        const userConfirmed = confirm('🍃 Customize your cookie experience:\n\n✅ Essential cookies always active.\n✅ Would you like to enable ANALYTICS cookies? (improve our garden)\n✅ Would you like to enable MARKETING/SOCIAL cookies? (personalized content)\n\nPress OK to enable Analytics only (recommended) or Cancel to keep only essentials.');
+        if (userConfirmed) {
+          setConsentAndNotify('custom');  // custom = analytics on, marketing off for demo
+        } else {
+          setConsentAndNotify('essential_only');
+        }
+      });
+    }
+    
+    if (footerPrefLink) {
+      footerPrefLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        // scroll to consent box
+        document.querySelector('.consent-box')?.scrollIntoView({ behavior: 'smooth' });
+        // highlight effect
+        const box = document.querySelector('.consent-box');
+        if (box) {
+          box.style.transition = '0.2s';
+          box.style.boxShadow = '0 0 0 2px #ff3b6f';
+          setTimeout(() => { box.style.boxShadow = ''; }, 1000);
+        }
+      });
+    }
+    
+    // Show current consent status on page load if not essential only by default display a gentle note
+    if (currentConsent === 'all') {
+      updateUIWithConsent('all');
+    } else if (currentConsent === 'custom') {
+      updateUIWithConsent('custom');
+    } else if (currentConsent === 'essential_only') {
+      // show a subtle message that essential cookies are active, but don't disturb too much
+      setTimeout(() => {
+        statusSpan.innerText = '🍪 Essential cookies are active. To enable full personalization, accept optional cookies above.';
+        statusDiv.style.display = 'flex';
+        setTimeout(() => {
+          if (statusDiv.style.display === 'flex') statusDiv.style.display = 'none';
+        }, 4500);
+      }, 800);
+    }
+    
+    // Additional feature: mock cookie banner for first-time visitors? but we simulate consistent state.
+    // Also provide a simulation of the 'essential' info tooltip.
+    const tableRows = document.querySelectorAll('.cookie-table tr');
+    // make interactive info
+    const cookieNote = document.createElement('div');
+    cookieNote.className = 'cookie-message';
+    cookieNote.style.marginTop = '16px';
+    cookieNote.style.fontSize = '0.85rem';
+    cookieNote.innerHTML = '<i class="fas fa-info-circle"></i> We never use invasive tracking. Our analytics are privacy-first and anonymized.';
+    document.querySelector('.policy-card .cookie-table')?.after(cookieNote);
+    
+    // Set active status for cookies page in nav: optional but not needed as class active is set in html
+    // Add smooth hover to table rows
+    const rows = document.querySelectorAll('.cookie-table tr');
+    rows.forEach(row => {
+      row.addEventListener('mouseenter', () => row.style.backgroundColor = 'rgba(255, 59, 111, 0.08)');
+      row.addEventListener('mouseleave', () => row.style.backgroundColor = '');
+    });
+    
+    // add a dynamic consent indicator on footer?
+    const footerCopy = document.querySelector('.footer-copy p');
+    if (footerCopy && !document.querySelector('.consent-badge-footer')) {
+      const badgeSpan = document.createElement('span');
+      badgeSpan.style.marginLeft = '12px';
+      badgeSpan.style.fontSize = '0.7rem';
+      badgeSpan.style.background = '#221e2b';
+      badgeSpan.style.padding = '2px 10px';
+      badgeSpan.style.borderRadius = '40px';
+      badgeSpan.style.display = 'inline-block';
+      badgeSpan.innerHTML = `<i class="fas fa-cookie"></i> Cookies: ${currentConsent === 'all' ? 'All enabled' : (currentConsent === 'custom' ? 'Custom' : 'Essentials only')}`;
+      footerCopy.appendChild(badgeSpan);
+      
+      // update badge dynamically after consent changes
+      const updateFooterBadge = () => {
+        const newLevel = localStorage.getItem('quinoraCookieConsent') || 'essential_only';
+        let text = newLevel === 'all' ? 'All enabled' : (newLevel === 'custom' ? 'Custom' : 'Essentials only');
+        badgeSpan.innerHTML = `<i class="fas fa-cookie"></i> Cookies: ${text}`;
+      };
+      // override setConsentAndNotify to also update badge (but we can just add event listener)
+      const originalSet = setConsentAndNotify;
+      window.setConsentAndNotify = function(level) {
+        originalSet(level);
+        updateFooterBadge();
+      };
+      setConsentAndNotify = function(level) {
+        localStorage.setItem('quinoraCookieConsent', level);
+        currentConsent = level;
+        updateUIWithConsent(level);
+        updateFooterBadge();
+      };
+      // rebind buttons to use new function just in case
+      if (acceptAllBtn) acceptAllBtn.onclick = () => setConsentAndNotify('all');
+      if (rejectNonEssentialBtn) rejectNonEssentialBtn.onclick = () => setConsentAndNotify('essential_only');
+      if (customizeBtn) customizeBtn.onclick = () => {
+        const userConfirmed = confirm('🍃 Customize cookie settings:\nAnalytics cookies help us improve.\nMarketing cookies personalize ads.\n\nPress OK to enable Analytics (non-marketing) or Cancel to keep essentials only.');
+        if (userConfirmed) setConsentAndNotify('custom');
+        else setConsentAndNotify('essential_only');
+      };
+      updateFooterBadge();
+    }
+  })();
+</script>
+</body>
+</html>

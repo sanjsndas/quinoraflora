@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Quinora Flora Retreat | Contact — Pink & Black Sanctuary</title>
+  <!-- Google Fonts & modern styling -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0a0a0a;
+      font-family: 'Inter', sans-serif;
+      color: #f0eef7;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --black: #0c0b0f;
+      --black-soft: #141217;
+      --pink-primary: #ff3b6f;
+      --pink-deep: #e91e63;
+      --pink-soft: #ff99b9;
+      --pink-glow: rgba(255, 59, 111, 0.2);
+      --text-light: #fef5f8;
+      --gray-muted: #cdc9d4;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e1b24;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--pink-primary);
+      border-radius: 12px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* header same as main site */
+    header {
+      background: rgba(12, 11, 15, 0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 59, 111, 0.3);
+      padding: 18px 0;
+    }
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .logo h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #ff7b9c, #ff3b6f);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      font-size: 0.85rem;
+      color: var(--pink-soft);
+      letter-spacing: 1px;
+    }
+    nav ul {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+    nav a {
+      text-decoration: none;
+      color: #f0eef7;
+      font-weight: 500;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    nav a:hover, nav a.active {
+      color: var(--pink-primary);
+      text-shadow: 0 0 6px #ff3b6f;
+    }
+
+    /* page hero */
+    .page-hero {
+      padding: 70px 0 40px;
+      text-align: center;
+      background: radial-gradient(circle at 20% 30%, #1e1824, #08070b);
+      border-bottom: 1px solid rgba(255, 59, 111, 0.2);
+    }
+    .page-hero h1 {
+      font-size: 3rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      background: linear-gradient(145deg, #fff, #ff99b9);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .page-hero p {
+      max-width: 680px;
+      margin: 18px auto 0;
+      font-size: 1.2rem;
+      color: var(--gray-muted);
+    }
+
+    /* contact main grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      margin: 64px 0 80px;
+    }
+    @media (max-width: 880px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 56px;
+      }
+    }
+
+    /* contact info cards */
+    .info-panel {
+      background: var(--black-soft);
+      border-radius: 42px;
+      padding: 36px 32px;
+      border: 1px solid rgba(255, 59, 111, 0.3);
+      box-shadow: 0 20px 32px -12px rgba(0,0,0,0.6);
+      transition: 0.2s;
+    }
+    .info-panel:hover {
+      border-color: var(--pink-primary);
+      box-shadow: 0 20px 32px -8px var(--pink-glow);
+    }
+    .info-panel h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 24px;
+      color: var(--pink-soft);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .contact-detail {
+      margin: 28px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+    }
+    .contact-detail i {
+      font-size: 1.8rem;
+      color: var(--pink-primary);
+      width: 40px;
+      margin-top: 4px;
+    }
+    .contact-detail div h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .contact-detail div p, .contact-detail div a {
+      color: #cbc6db;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .contact-detail div a:hover {
+      color: var(--pink-primary);
+    }
+    .social-links {
+      display: flex;
+      gap: 22px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+    .social-links a {
+      background: #221e2b;
+      width: 48px;
+      height: 48px;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--pink-soft);
+      font-size: 1.6rem;
+      transition: 0.25s;
+      border: 1px solid rgba(255, 59, 111, 0.3);
+    }
+    .social-links a:hover {
+      background: var(--pink-primary);
+      color: #0a0a0a;
+      transform: translateY(-4px);
+      border-color: transparent;
+    }
+
+    /* map placeholder */
+    .map-preview {
+      margin: 32px 0 0;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 59, 111, 0.4);
+    }
+    .map-preview img {
+      width: 100%;
+      display: block;
+      opacity: 0.9;
+    }
+
+    /* form styling */
+    .form-panel {
+      background: var(--black-soft);
+      border-radius: 42px;
+      padding: 36px 32px;
+      border: 1px solid rgba(255, 59, 111, 0.3);
+      box-shadow: 0 20px 32px -12px rgba(0,0,0,0.6);
+    }
+    .form-panel h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 12px;
+      color: var(--pink-soft);
+    }
+    .form-panel p {
+      margin-bottom: 28px;
+      color: #bcb5d0;
+    }
+    .input-group {
+      margin-bottom: 24px;
+    }
+    .input-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: var(--pink-soft);
+    }
+    .input-group input, .input-group select, .input-group textarea {
+      width: 100%;
+      background: #1e1b26;
+      border: 1px solid #332e3f;
+      padding: 14px 18px;
+      border-radius: 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      color: #f2ecff;
+      transition: 0.2s;
+    }
+    .input-group input:focus, .input-group select:focus, .input-group textarea:focus {
+      outline: none;
+      border-color: var(--pink-primary);
+      box-shadow: 0 0 0 2px rgba(255, 59, 111, 0.3);
+    }
+    .btn-submit {
+      background: var(--pink-primary);
+      border: none;
+      padding: 14px 32px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0a0a0a;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 100%;
+      font-family: 'Inter', sans-serif;
+    }
+    .btn-submit:hover {
+      background: #ff5c87;
+      transform: scale(0.98);
+      box-shadow: 0 8px 18px rgba(255, 59, 111, 0.4);
+    }
+    .success-message {
+      background: rgba(255, 59, 111, 0.2);
+      border-left: 4px solid var(--pink-primary);
+      padding: 16px;
+      border-radius: 20px;
+      margin-top: 20px;
+      display: none;
+      align-items: center;
+      gap: 12px;
+      color: #ffb7ce;
+    }
+    hr {
+      border-color: #2e2a36;
+      margin: 20px 0;
+    }
+
+    /* extra block */
+    .visit-cta {
+      background: linear-gradient(145deg, #110e17, #08060e);
+      border-radius: 42px;
+      padding: 48px 36px;
+      margin: 40px 0 70px;
+      text-align: center;
+      border: 1px solid rgba(255, 59, 111, 0.4);
+    }
+    .visit-cta h3 {
+      font-size: 2rem;
+      font-family: 'Playfair Display', serif;
+      color: var(--pink-soft);
+    }
+    .visit-cta .btn-outline {
+      background: transparent;
+      border: 2px solid var(--pink-primary);
+      padding: 12px 32px;
+      border-radius: 60px;
+      color: var(--pink-primary);
+      font-weight: 600;
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .visit-cta .btn-outline:hover {
+      background: var(--pink-primary);
+      color: #0a0a0a;
+    }
+
+    footer {
+      background: #07060a;
+      padding: 48px 0 32px;
+      margin-top: 20px;
+      border-top: 2px solid var(--pink-primary);
+    }
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+    .footer-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--pink-soft);
+    }
+    .footer-info p {
+      margin: 8px 0;
+      font-size: 1rem;
+    }
+    .footer-info i {
+      color: var(--pink-primary);
+      width: 28px;
+    }
+    .footer-copy {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.85rem;
+      color: #7a718b;
+    }
+    @media (max-width: 760px) {
+      .container { padding: 0 20px; }
+      .page-hero h1 { font-size: 2.3rem; }
+      nav ul { gap: 16px; flex-wrap: wrap; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo">
+      <h1>🌺 Quinora Flora Retreat</h1>
+      <p>where black elegance meets pink petals</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero">
+    <div class="container">
+      <h1>Reach Out & Cultivate Connection</h1>
+      <p>Whether you dream of a pink & black sanctuary, need expert advice, or simply want to wander through our gardens — we’re here to welcome you.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- main contact grid: info + form -->
+    <div class="contact-grid">
+      <!-- left side: location, social, hours, map -->
+      <div class="info-panel">
+        <h2><i class="fas fa-map-pin" style="font-size: 1.8rem;"></i> Visit the retreat</h2>
+        <div class="contact-detail">
+          <i class="fas fa-location-dot"></i>
+          <div>
+            <h3>Quinora Flora Retreat</h3>
+            <p>1280 Edenvale Lane, Serenity Valley, CA 93928<br>Nestled among redwoods & black bamboo groves</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <i class="fas fa-phone-alt"></i>
+          <div>
+            <h3>Speak with a garden curator</h3>
+            <p><a href="tel:+18884279467">+1 (888) 427-9467</a>  |  <a href="tel:+1408555QUINORA">+1 (408) 555-QUINORA</a><br>Mon–Sat: 9am–6pm (PST)</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <i class="far fa-envelope"></i>
+          <div>
+            <h3>Email us</h3>
+            <p><a href="mailto:hello@quinoraflora.com">hello@quinoraflora.com</a><br>For private events: <a href="mailto:events@quinoraflora.com">events@quinoraflora.com</a></p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <i class="far fa-clock"></i>
+          <div>
+            <h3>Garden gates open</h3>
+            <p>April – October: 9:00 AM – 6:00 PM<br>November – March: 10:00 AM – 4:00 PM<br>Closed on Thanksgiving & Christmas Day</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <div class="map-preview">
+          <!-- static map style image (artistic garden map concept) -->
+          <img src="https://picsum.photos/id/96/600/220" alt="Aerial garden map quinora flora retreat" style="width:100%; height:auto; object-fit:cover;">
+          <p style="font-size:0.7rem; margin-top: 8px; text-align:center; color:#aa9fc9;"><i class="fas fa-map"></i> 1280 Edenvale Lane – follow the pink blossom trail</p>
+        </div>
+      </div>
+
+      <!-- right side: contact form with JavaScript simulation -->
+      <div class="form-panel">
+        <h2><i class="fas fa-paper-plane"></i> Send us a petalgram</h2>
+        <p>We’d love to hear about your gardening dreams, workshop inquiries, or collaboration ideas. Every message gets a personal reply within 24 hours.</p>
+        <form id="contactForm">
+          <div class="input-group">
+            <label>Full name *</label>
+            <input type="text" id="fullname" placeholder="e.g., Rosalind Blackwood" required>
+          </div>
+          <div class="input-group">
+            <label>Email address *</label>
+            <input type="email" id="email" placeholder="hello@blossom.com" required>
+          </div>
+          <div class="input-group">
+            <label>Phone (optional)</label>
+            <input type="tel" id="phone" placeholder="+1 (555) 000-9999">
+          </div>
+          <div class="input-group">
+            <label>I'm interested in *</label>
+            <select id="interest">
+              <option value="Garden Consultation">🌿 Garden Design Consultation</option>
+              <option value="Workshops & Events">🌸 Workshops & Events</option>
+              <option value="Nursery & Plant Sales">🖤 Rare Plant / Nursery Sales</option>
+              <option value="Private Tour or Wedding">💒 Private Tour / Wedding Venue</option>
+              <option value="Volunteering">🌱 Volunteering & Community</option>
+              <option value="General Inquiry">📬 General Inquiry</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label>Message *</label>
+            <textarea rows="5" id="message" placeholder="Tell us about your pink & black garden vision, or any questions..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit"><i class="fas fa-feather-alt"></i> Send message</button>
+          <div id="formFeedback" class="success-message">
+            <i class="fas fa-check-circle" style="font-size: 1.4rem;"></i> <span id="feedbackText">Thank you! Your message has been delivered to the Quinora team.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- extra inspirational block: contact perks & directions -->
+    <div class="visit-cta">
+      <h3>✨ Plan your sensory journey</h3>
+      <p style="max-width:700px; margin:16px auto 0; color:#cfc6e8;">Stroll through our signature Pink & Black Labyrinth, attend a pruning masterclass, or simply enjoy botanical tea in our ebony pavilion. <br>Group tours, photography permits, and private events available — just ask!</p>
+      <a href="#" class="btn-outline" id="directionBtn"><i class="fas fa-directions"></i> Get directions (Google Maps)</a>
+      <p style="margin-top: 24px; font-size:0.9rem;"><i class="fas fa-parking"></i> Free parking | Wheelchair accessible paths | Service dogs welcome</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>🌺 Quinora Flora Retreat</h3>
+        <p><i class="fas fa-map-marker-alt"></i>  1280 Edenvale Lane, Serenity Valley, CA 93928</p>
+        <p><i class="fas fa-phone-alt"></i>  +1 (888) 427-9467  |  +1 (408) 555-QUINORA</p>
+        <p><i class="far fa-envelope"></i>  hello@quinoraflora.com</p>
+        <p><i class="far fa-clock"></i>  Open daily: 9am–6pm (Apr–Oct) | 10am–4pm (Nov–Mar)</p>
+      </div>
+      <div class="footer-info">
+        <p><strong>Visit our nursery & meditation gardens</strong><br>Experience the pink & black wonder in person. Group tours available.</p>
+        <p><i class="fab fa-instagram"></i> @quinoraflora  |  <i class="fab fa-pinterest"></i> pinkblackgarden</p>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-copy">
+      <p>© 2026 Quinora Flora Retreat — Cultivating Contrast, Honoring Nature. All rights reserved. | A pink & black botanical sanctuary since 2018.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function() {
+    const form = document.getElementById('contactForm');
+    const feedbackDiv = document.getElementById('formFeedback');
+    const feedbackSpan = document.getElementById('feedbackText');
+
+    // Helper to show feedback message
+    function showFeedback(message, isError = false) {
+      feedbackDiv.style.display = 'flex';
+      feedbackSpan.innerText = message;
+      if (isError) {
+        feedbackDiv.style.borderLeftColor = '#ff3b6f';
+        feedbackDiv.style.backgroundColor = 'rgba(255, 59, 111, 0.2)';
+      } else {
+        feedbackDiv.style.borderLeftColor = '#ff3b6f';
+        feedbackDiv.style.backgroundColor = 'rgba(255, 59, 111, 0.2)';
+      }
+      setTimeout(() => {
+        feedbackDiv.style.display = 'none';
+      }, 5000);
+    }
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const fullname = document.getElementById('fullname').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const interest = document.getElementById('interest').value;
+
+      if (!fullname || !email || !message) {
+        showFeedback('❌ Please fill in all required fields (name, email, message).', true);
+        return;
+      }
+      if (!email.includes('@') || !email.includes('.')) {
+        showFeedback('❌ Please enter a valid email address.', true);
+        return;
+      }
+
+      // Simulate successful submission
+      const submitBtn = form.querySelector('.btn-submit');
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Sending...';
+      submitBtn.disabled = true;
+
+      setTimeout(() => {
+        // Reset form
+        document.getElementById('fullname').value = '';
+        document.getElementById('email').value = '';
+        document.getElementById('phone').value = '';
+        document.getElementById('message').value = '';
+        document.getElementById('interest').selectedIndex = 0;
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+        showFeedback(`✨ Thank you ${fullname}! We'll reach out within 24h about "${interest}". Welcome to the Quinora family.`);
+      }, 800);
+    });
+
+    // optional direction button mockup (alert + demo)
+    const dirBtn = document.getElementById('directionBtn');
+    if (dirBtn) {
+      dirBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert("📍 Quinora Flora Retreat: 1280 Edenvale Lane, Serenity Valley, CA 93928.\nUse GPS: 36.482° N, -121.234° W. Follow signs with pink markers. We can't wait to welcome you!");
+      });
+    }
+  })();
+</script>
+</body>
+</html>

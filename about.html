@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Quinora Flora Retreat | About — Pink & Black Sanctuary</title>
+  <!-- Google Fonts & modern styling -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0a0a0a;
+      font-family: 'Inter', sans-serif;
+      color: #f0eef7;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --black: #0c0b0f;
+      --black-soft: #141217;
+      --pink-primary: #ff3b6f;
+      --pink-deep: #e91e63;
+      --pink-soft: #ff99b9;
+      --pink-glow: rgba(255, 59, 111, 0.2);
+      --text-light: #fef5f8;
+      --gray-muted: #cdc9d4;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1e1b24;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--pink-primary);
+      border-radius: 12px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* header identical to homepage */
+    header {
+      background: rgba(12, 11, 15, 0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 59, 111, 0.3);
+      padding: 18px 0;
+    }
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .logo h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #ff7b9c, #ff3b6f);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      font-size: 0.85rem;
+      color: var(--pink-soft);
+      letter-spacing: 1px;
+    }
+    nav ul {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+    nav a {
+      text-decoration: none;
+      color: #f0eef7;
+      font-weight: 500;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    nav a:hover, nav a.active {
+      color: var(--pink-primary);
+      text-shadow: 0 0 6px #ff3b6f;
+    }
+
+    /* about hero */
+    .about-hero {
+      background: radial-gradient(circle at 70% 20%, #1f192b, #07050b);
+      padding: 70px 0 60px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 59, 111, 0.3);
+    }
+    .about-hero h1 {
+      font-size: 3.5rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      background: linear-gradient(135deg, #fff, #ff99b9);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 18px;
+    }
+    .about-hero p {
+      max-width: 780px;
+      margin: 0 auto;
+      font-size: 1.25rem;
+      color: #ddd2e8;
+    }
+
+    /* content sections */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid rgba(255, 59, 111, 0.15);
+    }
+    .section:last-child {
+      border-bottom: none;
+    }
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .about-img {
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 20px 32px -12px rgba(0,0,0,0.6);
+      border: 1px solid rgba(255, 59, 111, 0.4);
+    }
+    .about-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .about-img:hover img {
+      transform: scale(1.02);
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      margin-bottom: 24px;
+      color: var(--pink-soft);
+      border-left: 4px solid var(--pink-primary);
+      padding-left: 20px;
+    }
+    .section-sub {
+      font-size: 1.1rem;
+      color: var(--gray-muted);
+      margin-bottom: 28px;
+      line-height: 1.6;
+    }
+    .values-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-top: 32px;
+    }
+    .value-card {
+      background: var(--black-soft);
+      border-radius: 28px;
+      padding: 28px 20px;
+      flex: 1 1 200px;
+      text-align: center;
+      border-bottom: 3px solid var(--pink-primary);
+      transition: 0.2s;
+    }
+    .value-card i {
+      font-size: 2.5rem;
+      color: var(--pink-primary);
+      margin-bottom: 16px;
+    }
+    .value-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 24px;
+      margin: 40px 0 20px;
+    }
+    .stat-bubble {
+      background: #1b1724;
+      border-radius: 48px;
+      padding: 20px 32px;
+      text-align: center;
+      flex: 1;
+      min-width: 160px;
+      border: 1px solid rgba(255, 59, 111, 0.4);
+    }
+    .stat-number {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: var(--pink-primary);
+      font-family: 'Playfair Display', serif;
+    }
+    .timeline-item {
+      margin-bottom: 28px;
+      padding-left: 24px;
+      border-left: 2px solid var(--pink-primary);
+    }
+    .timeline-year {
+      font-weight: 800;
+      color: var(--pink-soft);
+      font-size: 1.4rem;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 32px;
+      margin-top: 32px;
+    }
+    .team-card {
+      background: var(--black-soft);
+      border-radius: 32px;
+      padding: 24px;
+      text-align: center;
+      transition: all 0.2s;
+      border: 1px solid rgba(255, 59, 111, 0.2);
+    }
+    .team-card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 18px;
+      border: 2px solid var(--pink-primary);
+    }
+    .btn-style {
+      background: var(--pink-primary);
+      border: none;
+      padding: 12px 32px;
+      border-radius: 60px;
+      font-weight: 600;
+      color: #0a0a0a;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-block;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+    .btn-style:hover {
+      background: #ff1f5a;
+      transform: scale(1.02);
+      box-shadow: 0 0 12px var(--pink-glow);
+    }
+    footer {
+      background: #07060a;
+      padding: 48px 0 32px;
+      margin-top: 40px;
+      border-top: 2px solid var(--pink-primary);
+    }
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+    .footer-info h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--pink-soft);
+    }
+    .footer-info p {
+      margin: 8px 0;
+    }
+    .footer-info i {
+      color: var(--pink-primary);
+      width: 28px;
+    }
+    .footer-copy {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.85rem;
+      color: #7a718b;
+    }
+    hr {
+      border-color: #2e2a36;
+      margin: 20px 0;
+    }
+    @media (max-width: 780px) {
+      .grid-2col { grid-template-columns: 1fr; gap: 32px; }
+      .about-hero h1 { font-size: 2.5rem; }
+      .section-title { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo">
+      <h1>🌺 Quinora Flora Retreat</h1>
+      <p>where black elegance meets pink petals</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="about-hero">
+    <div class="container">
+      <h1>Rooted in contrast,<br>Blooming with purpose</h1>
+      <p>Quinora Flora Retreat is more than a garden — it’s a sanctuary where the drama of black foliage dances with the tenderness of pink blooms. A place for dreamers, horticulturists, and seekers of beauty.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- story & mission section -->
+    <div class="section">
+      <div class="grid-2col">
+        <div>
+          <h2 class="section-title">Our story: the birth of a pink & black sanctuary</h2>
+          <p class="section-sub">Founded in 2018 by botanical artist Elara Quin, Quinora Flora Retreat began as a single acre of wild woodland transformed into a living canvas. Elara’s vision was radical: prove that gardens rooted in dark, moody foliage paired with vibrant pink blossoms could evoke both serenity and passion. What started as a personal experiment — planting ‘Black Lace’ elderberry beside clusters of ‘Pink Profusion’ salvia — quickly gained recognition as a movement. Today, the retreat spans 22 acres of curated gardens, educational facilities, and a rare-plant nursery visited by thousands each year.</p>
+          <p class="section-sub">We’re a team of gardeners, designers, ecologists, and storytellers dedicated to showcasing the unparalleled beauty of botanical contrast. Our ethos: every leaf, every petal, every shadow tells a story of resilience and elegance.</p>
+          <a href="#visit" class="btn-style" style="margin-top: 12px; display: inline-block;">Explore the grounds <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="about-img">
+          <img src="https://picsum.photos/id/126/600/500" alt="Founder walking through pink and black garden">
+        </div>
+      </div>
+    </div>
+
+    <!-- mission & values -->
+    <div class="section">
+      <h2 class="section-title">Our mission — Cultivating harmony through contrast</h2>
+      <div class="grid-2col">
+        <div>
+          <p>We believe gardening is an act of radical hope. By merging the mystique of near-black foliage with the uplifting energy of pink blossoms, we create immersive environments that heal, inspire, and connect communities. Quinora Flora Retreat is committed to:</p>
+          <ul style="margin: 24px 0 0 20px; color: #cfc8e2;">
+            <li>🌱 Preserving rare dark-leaf cultivars and heritage pink perennials</li>
+            <li>🎓 Offering accessible workshops on sustainable design & horticulture therapy</li>
+            <li>🌍 Championing regenerative land practices and pollinator conservation</li>
+            <li>🎨 Elevating garden art through the pink & black aesthetic philosophy</li>
+          </ul>
+        </div>
+        <div class="values-list">
+          <div class="value-card"><i class="fas fa-hand-holding-heart"></i><h3>Mindful Curation</h3><p>Each plant selected for ecological synergy & visual poetry.</p></div>
+          <div class="value-card"><i class="fas fa-leaf"></i><h3>Regenerative Soul</h3><p>No-till methods, water-wise design, organic first.</p></div>
+          <div class="value-card"><i class="fas fa-palette"></i><h3>Artistic Vision</h3><p>Pink & black as timeless, emotional palette.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- impact stats & timeline -->
+    <div class="section">
+      <h2 class="section-title">The retreat by the numbers</h2>
+      <div class="stats-row">
+        <div class="stat-bubble"><div class="stat-number">22+</div><div>acres of curated gardens</div></div>
+        <div class="stat-bubble"><div class="stat-number">8400+</div><div>dark-foliage specimens</div></div>
+        <div class="stat-bubble"><div class="stat-number">12.4k</div><div>pink perennials planted</div></div>
+        <div class="stat-bubble"><div class="stat-number">6.8k</div><div>workshop attendees</div></div>
+      </div>
+      <div style="margin-top: 48px;">
+        <h3 class="section-title" style="font-size: 1.8rem;">Milestones on the path</h3>
+        <div class="timeline-item"><span class="timeline-year">2018</span> — Elara Quin plants first 200 ‘Black Mondo’ grasses & ‘Sarah Bernhardt’ peonies, opens private garden tours.</div>
+        <div class="timeline-item"><span class="timeline-year">2020</span> — Quinora officially becomes a nonprofit educational sanctuary; launches “Pink & Black Design Certification”.</div>
+        <div class="timeline-item"><span class="timeline-year">2022</span> — Awarded “Best Thematic Garden” by Pacific Horticulture Society; expands nursery with 140+ rare cultivars.</div>
+        <div class="timeline-item"><span class="timeline-year">2025</span> — 15,000+ visitors, recognized as International Color in Landscaping Excellence winner, carbon-positive operations.</div>
+        <div class="timeline-item"><span class="timeline-year">2026</span> — Opening of the “Noir & Bloom” educational pavilion + digital AR garden planner launch.</div>
+      </div>
+    </div>
+
+    <!-- team / founders + experts -->
+    <div class="section">
+      <h2 class="section-title">The keepers of the palette</h2>
+      <p class="section-sub">A passionate collective of horticulturists, artists, and land stewards who nurture every corner of Quinora.</p>
+      <div class="team-grid">
+        <div class="team-card">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Elara Quin">
+          <h3>Elara Quin</h3>
+          <p style="color: var(--pink-soft);">Founder & Creative Director</p>
+          <p style="font-size: 0.9rem;">Visionary behind the pink & black aesthetic, author of “Dark Petals, Bright Hearts”.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Marcus Velez">
+          <h3>Marcus Velez</h3>
+          <p style="color: var(--pink-soft);">Head of Horticulture</p>
+          <p style="font-size: 0.9rem;">20+ years in rare foliage propagation, conservation specialist.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Lin Wei">
+          <h3>Lin Wei</h3>
+          <p style="color: var(--pink-soft);">Landscape Architect</p>
+          <p style="font-size: 0.9rem;">Designs immersive experiences, black-structure pioneer.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Julian Frost">
+          <h3>Julian Frost</h3>
+          <p style="color: var(--pink-soft);">Education & Therapy Lead</p>
+          <p style="font-size: 0.9rem;">Horticultural therapist, runs community outreach programs.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- philosophy: deeper into pink & black gardening ethos -->
+    <div class="section">
+      <div class="grid-2col">
+        <div class="about-img">
+          <img src="https://picsum.photos/id/128/600/500" alt="black and pink garden meditation spot">
+        </div>
+        <div>
+          <h2 class="section-title">Why pink & black? A philosophy of duality</h2>
+          <p>In nature, contrast creates depth. The deepest shadows make the light feel sacred. Our gardens are living metaphors: black represents the fertile unknown, the soil of dreams; pink symbolizes joy, tenderness, and the bloom of existence. By weaving them together, we invite visitors to embrace both vulnerability and strength. This duality is reflected in our signature designs — from ‘Black Scallop’ ajuga weaving through ‘Pink Splash’ creeping phlox, to towering ‘Black Tower’ elderberry beneath arches of ‘New Dawn’ pale pink roses.</p>
+          <p>We also champion “chromatic biodiversity”: 98% of our plants support native pollinators, proving that high-impact aesthetics and ecological responsibility are perfect partners.</p>
+          <a href="index.html" class="btn-style" style="margin-top: 16px;">Explore garden gallery <i class="fas fa-seedling"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- visit / connect section -->
+    <div class="section" id="visit">
+      <h2 class="section-title">Experience the sanctuary in person</h2>
+      <div class="grid-2col">
+        <div>
+          <p>Quinora Flora Retreat welcomes garden lovers, students, and dreamers year-round. Stroll through the “Midnight Rose Labyrinth”, join seasonal pruning workshops, or simply sit among the pink hydrangeas under black bamboo canopies. Our visitor center offers curated plant sales, botanical teas, and guided tours that unveil the stories behind each border.</p>
+          <p><i class="fas fa-clock" style="color: var(--pink-primary);"></i> <strong>Open hours:</strong> Daily 9am–6pm (Apr–Oct) / 10am–4pm (Nov–Mar)<br>
+          <i class="fas fa-ticket-alt"></i> <strong>Admission:</strong> $18 adults, $12 seniors & students, children under 12 free. Members enjoy unlimited visits & exclusive workshops.</p>
+          <p><i class="fas fa-map-pin"></i> 1280 Edenvale Lane, Serenity Valley, CA 93928<br>
+          <i class="fas fa-phone-alt"></i> +1 (888) 427-9467  |  hello@quinoraflora.com</p>
+          <a href="contact.html" class="btn-style">Plan your visit <i class="fas fa-calendar-alt"></i></a>
+        </div>
+        <div class="about-img">
+          <img src="https://picsum.photos/id/96/600/500" alt="Quinora entrance with pink flowers">
+        </div>
+      </div>
+    </div>
+
+    <!-- additional testimonial / community snippet -->
+    <div class="section">
+      <div style="background: #100e17; border-radius: 40px; padding: 40px 32px; text-align: center;">
+        <i class="fas fa-quote-left" style="font-size: 2rem; color: var(--pink-primary); opacity: 0.7;"></i>
+        <p style="font-size: 1.3rem; max-width: 800px; margin: 20px auto; font-style: italic; color: #f1e9ff;">“Quinora taught me that gardening can be both fierce and tender. Their pink & black borders are not just beautiful — they’re a balm for the soul. I’ve never seen such dedication to plant diversity and artistic integrity.”</p>
+        <p>— Dr. Yuki Tanaka, author of <em>The Colorful Garden Revolution</em></p>
+        <div style="margin-top: 28px;">
+          <span class="stat-bubble" style="display: inline-block; background: #231f2d;"><i class="fas fa-users"></i> 4.98 ★ from 1,200+ visitor reviews</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>🌺 Quinora Flora Retreat</h3>
+        <p><i class="fas fa-map-marker-alt"></i>  1280 Edenvale Lane, Serenity Valley, CA 93928</p>
+        <p><i class="fas fa-phone-alt"></i>  +1 (888) 427-9467  |  +1 (408) 555-QUINORA</p>
+        <p><i class="far fa-envelope"></i>  hello@quinoraflora.com</p>
+        <p><i class="far fa-clock"></i>  Open daily: 9am–6pm (April–Oct) | 10am–4pm (Nov–Mar)</p>
+      </div>
+      <div class="footer-info">
+        <p><strong>Visit our nursery & meditation gardens</strong><br>Experience the pink & black wonder in person. Group tours available.</p>
+        <p><i class="fab fa-instagram"></i> @quinoraflora  |  <i class="fab fa-pinterest"></i> pinkblackgarden</p>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-copy">
+      <p>© 2026 Quinora Flora Retreat — Cultivating Contrast, Honoring Nature. All rights reserved. | A pink & black botanical sanctuary since 2018.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
